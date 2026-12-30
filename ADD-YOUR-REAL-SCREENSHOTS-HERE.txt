@@ -1,0 +1,1 @@
+Add genuine screenshots here after completing your AWS configuration. Do not add credentials or private keys.

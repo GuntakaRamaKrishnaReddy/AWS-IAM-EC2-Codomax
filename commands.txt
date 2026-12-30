@@ -1,0 +1,11 @@
+# Run on an Amazon Linux 2023 EC2 instance
+sudo dnf update -y
+sudo dnf install httpd -y
+sudo systemctl enable --now httpd
+sudo systemctl status httpd
+
+# Copy your index.html to the Apache document root
+sudo cp index.html /var/www/html/index.html
+
+# Verify locally from the EC2 instance
+curl -I http://localhost
